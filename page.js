@@ -9,7 +9,7 @@ document.addEventListener('click',e=>{const d=e.target.closest('button.dev');if(
 $$('[data-z]',Z).forEach(b=>b.onclick=()=>+b.dataset.z?look(at+ +b.dataset.z):Z.close());
 Z.addEventListener('keydown',e=>{if(e.key==='ArrowRight')look(at+1);if(e.key==='ArrowLeft')look(at-1)});Z.addEventListener('click',e=>{if(e.target.classList.contains('zi'))Z.close()});Z.addEventListener('close',()=>from&&from.focus());
 /* the demo of the dashboard */
-const D=$('#demo'),opener=$('a[href="#demo"]');opener.onclick=e=>{e.preventDefault();const f=document.createElement('iframe');f.src='demo/index.html';f.title='Betty’s dashboard, demo';$('.fr').replaceChildren(f);D.showModal()};
+const D=$('#demo'),opener=$('a[href="#demo"]');opener.onclick=e=>{e.preventDefault();const f=document.createElement('iframe');f.src='demo/index.html';f.title='Betty’s Admin, demo';$('.fr').replaceChildren(f);D.showModal()};
 $('button',D).onclick=()=>D.close();D.addEventListener('close',()=>{$('.fr').replaceChildren();opener.focus()});addEventListener('message',e=>{if(e.data==='demo:close'||e.data?.type==='demo:close')D.close()});
 /* drag the rows with the mouse; touch already scrolls by itself */
 $$('.strip,.four,.three').forEach(s=>{let x0,l0,last,t,v=0,on=0,raf,moved=false;
