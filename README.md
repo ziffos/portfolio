@@ -1,7 +1,7 @@
 # Portfolio
 
-Being rebuilt from scratch. Until the new site is ready, `index.html` shows only a name and contact links.
+The portfolio of Dinos Constantinou: https://ziffos.github.io/portfolio/
 
-The previous site is in the git history, last at commit `e88f214`.
+A static site, no build step: `index.html`, `style.css`, `page.js`, pictures in `img/` and a built demo of the restaurant dashboard in `demo/`. All figures, messages, people and films in the pictures and the demo are made up.
 
-Pushing to `claude/portfolio-build-design-2xvw6y` deploys to https://ziffos.github.io/portfolio/ through `.github/workflows/pages.yml`.
+Pushing to `claude/portfolio-build-design-2xvw6y` deploys the site through `.github/workflows/pages.yml`. Raise `?v=` in `index.html` when `style.css` or `page.js` changes.
