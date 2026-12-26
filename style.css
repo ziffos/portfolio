@@ -62,4 +62,11 @@ dialog{border:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:non
 @media(max-width:700px){.lineup .z{display:none}}
 .phones .cap{min-height:5.8em}
 
+.strip{align-items:flex-start}
+@media(min-width:701px){#bettys .strip{align-items:flex-end}}
+nav{flex-wrap:wrap;column-gap:20px}nav a{white-space:nowrap}
+@media(max-width:480px){nav a{font-size:.9rem}nav span{gap:14px}}
+@media(max-width:340px){nav a{font-size:.8rem}nav span{gap:11px}nav{column-gap:12px}}
+@media(min-width:701px){#bettys .cap{min-height:7.3em}}
+
 .can,.can button.dev{cursor:grab}.drag,.drag button.dev{cursor:grabbing}.can,.zi{user-select:none;-webkit-user-select:none}.zi{cursor:grab;touch-action:pan-y pinch-zoom}.zi:active{cursor:grabbing}
