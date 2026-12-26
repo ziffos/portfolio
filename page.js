@@ -1,6 +1,6 @@
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
 const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
-$$('.more').forEach(m=>{const s=$('.strip',m),b=$$('.arr button',m);const upd=()=>{b[0].disabled=s.scrollLeft<8;b[1].disabled=s.scrollLeft>s.scrollWidth-s.clientWidth-8};
+$$('.more').forEach(m=>{const s=$('.strip',m),b=$$('.arr button',m);const upd=()=>{b[0].parentElement.style.visibility=s.scrollWidth>s.clientWidth+8?'':'hidden';b[0].disabled=s.scrollLeft<8;b[1].disabled=s.scrollLeft>s.scrollWidth-s.clientWidth-8};
   b.forEach(x=>x.onclick=()=>s.scrollBy({left:x.dataset.go*s.clientWidth*.7,behavior:smooth()}));s.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()});
 /* larger picture: step through one project's pictures */
 const Z=$('#zoom'),zi=$('.zi img'),zt=$('p',Z);let list=[],at=0,from=null;

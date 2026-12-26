@@ -57,4 +57,9 @@ dialog{border:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:non
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dev{transition:none!important}}
 
 #contact .sum a{display:inline-flex;min-height:44px;align-items:center;overflow-wrap:anywhere}
+.droid .case::after,.phone.droid .case::after{width:5.6cqw;height:5.6cqw;margin-left:-2.8cqw;top:6.6cqw;border-radius:50%}
+.lineup .z{left:calc(var(--pad) + min(34vw,486px));width:min(14vw,200px);bottom:5%}
+@media(max-width:700px){.lineup .z{display:none}}
+.phones .cap{min-height:5.8em}
+
 .can,.can button.dev{cursor:grab}.drag,.drag button.dev{cursor:grabbing}.can,.zi{user-select:none;-webkit-user-select:none}.zi{cursor:grab;touch-action:pan-y pinch-zoom}.zi:active{cursor:grabbing}
